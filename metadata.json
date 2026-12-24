@@ -1,0 +1,6 @@
+{
+  "name": "CYBER LAB X",
+  "description": "Interactive browser-based cybersecurity education platform covering image steganography, phishing URL analysis, Android permissions, and SOC malware incident response.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
